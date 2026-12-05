@@ -1,0 +1,51 @@
+/* ── Design Tokens ALTER (Résolution CSS instantanée Light / Dark) ── */
+:root {
+  --alter-orange: #FF6B00;
+  --alter-orange-hover: #EA580C;
+  --alter-font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+
+  /* Thème Clair par défaut */
+  --alter-bg: #f2f4f8;
+  --alter-bg-dot: rgba(70, 85, 115, 0.22);
+  --alter-text-primary: #0f172a;
+  --alter-text-secondary: #64748b;
+  --alter-text-muted: #64748b;
+  --alter-surface: rgba(255, 255, 255, 0.94);
+  --alter-glass-bg: rgba(255, 255, 255, 0.78);
+  --alter-glass-strong: rgba(255, 255, 255, 0.96);
+  --alter-border: rgba(15, 23, 42, 0.08);
+  --alter-glass-border: rgba(255, 255, 255, 0.85);
+  --alter-input-bg: #ffffff;
+  --alter-input-border: rgba(0, 0, 0, 0.1);
+  --alter-card-shadow: 0 30px 70px rgba(0, 20, 60, 0.1), 0 8px 20px rgba(0, 20, 60, 0.04), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.95);
+  --alter-neon-glow: radial-gradient(circle, rgba(255, 138, 61, 0.1) 0%, rgba(255, 169, 107, 0.05) 36%, transparent 70%);
+
+  /* Bezel tuiles Wii U (Clair) */
+  --alter-tile-bezel-bg: linear-gradient(155deg, #ffffff 0%, #e5e9f0 48%, #c9d2df 100%);
+  --alter-tile-bezel-border: 1px solid rgba(255, 255, 255, 0.95);
+  --alter-tile-shadow: 0 8px 20px rgba(15, 23, 42, 0.1), 0 2px 5px rgba(15, 23, 42, 0.06), inset 0 2px 3px rgba(255, 255, 255, 1), inset 0 -2px 4px rgba(148, 163, 184, 0.35);
+  --alter-tile-shadow-hover: 0 14px 28px rgba(15, 23, 42, 0.16), 0 0 16px rgba(255, 107, 0, 0.18), inset 0 2px 3px rgba(255, 255, 255, 1), inset 0 -2px 4px rgba(148, 163, 184, 0.4);
+}
+
+html.dark {
+  --alter-bg: #090a10;
+  --alter-bg-dot: rgba(255, 255, 255, 0.22);
+  --alter-text-primary: #f8fafc;
+  --alter-text-secondary: rgba(255, 255, 255, 0.58);
+  --alter-text-muted: #94a3b8;
+  --alter-surface: rgba(21, 24, 36, 0.94);
+  --alter-glass-bg: rgba(18, 20, 29, 0.76);
+  --alter-glass-strong: rgba(18, 20, 29, 0.95);
+  --alter-border: rgba(255, 255, 255, 0.1);
+  --alter-glass-border: rgba(255, 255, 255, 0.14);
+  --alter-input-bg: rgba(255, 255, 255, 0.04);
+  --alter-input-border: rgba(255, 255, 255, 0.12);
+  --alter-card-shadow: 0 30px 70px rgba(0, 0, 0, 0.65), 0 10px 24px rgba(0, 0, 0, 0.4), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.18);
+  --alter-neon-glow: radial-gradient(circle, rgba(234, 88, 12, 0.24) 0%, rgba(154, 52, 18, 0.1) 38%, transparent 70%);
+
+  /* Bezel tuiles Wii U (Sombre) */
+  --alter-tile-bezel-bg: linear-gradient(155deg, rgba(255, 255, 255, 0.32) 0%, rgba(180, 194, 214, 0.16) 48%, rgba(51, 65, 85, 0.55) 100%);
+  --alter-tile-bezel-border: 1px solid rgba(255, 255, 255, 0.24);
+  --alter-tile-shadow: 0 10px 24px rgba(0, 0, 0, 0.45), inset 0 1.5px 2px rgba(255, 255, 255, 0.35), inset 0 -2px 4px rgba(0, 0, 0, 0.5);
+  --alter-tile-shadow-hover: 0 16px 34px rgba(0, 0, 0, 0.55), 0 0 18px rgba(255, 107, 0, 0.25), inset 0 1.5px 2px rgba(255, 255, 255, 0.5), inset 0 -2px 4px rgba(0, 0, 0, 0.45);
+}

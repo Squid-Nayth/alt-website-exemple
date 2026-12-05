@@ -1,0 +1,45 @@
+@import './styles/tokens.css';
+@import './styles/animations.css';
+@import './styles/app-icons.css';
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+  background-color: var(--alter-bg);
+  color: var(--alter-text-primary);
+  font-family: var(--alter-font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Fond à grille de pointillés natif (rendu immédiat sans SVG réactif) */
+.alter-dot-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: var(--alter-bg);
+  background-image: radial-gradient(circle at 12px 12px, var(--alter-bg-dot) 1.25px, transparent 1.25px);
+  background-size: 24px 24px;
+}
+
+/* Scrollbar discrète */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(139, 92, 246, 0.3); border-radius: 999px; }
